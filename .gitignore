@@ -7,3 +7,9 @@
 # Ansible.
 *.retry
 */roles/*
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
